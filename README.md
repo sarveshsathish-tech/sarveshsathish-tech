@@ -1,10 +1,9 @@
 ## Hi, I'm Sarvesh 👋
 
-Software Engineer at **Visa**, Georgia Tech alum. I build backend services and APIs, and I like working where software meets data and ML.
+Software Engineer at **Visa** · Georgia Tech. I build backend services and APIs, and I like working where software meets data and ML.
 
 - 🛠️ **Day to day:** Java, Spring Boot, REST APIs, Python
 - 📊 **Also into:** data analysis, machine learning, data science research (DS@GT)
-- 🌱 **Exploring:** distributed systems, LLM evaluation, robotics simulation
 
 ### Featured projects
 
